@@ -1,0 +1,15 @@
+[
+  {
+    "id": 1,
+    "title": "Teclado",
+    "description": "Mec�nico",
+    "code": "KB-001",
+    "price": 25000,
+    "status": true,
+    "stock": 10,
+    "category": "Tecnologia",
+    "thumbnails": [
+      "/imgs/kb1.png"
+    ]
+  }
+]
